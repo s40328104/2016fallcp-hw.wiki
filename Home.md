@@ -6,9 +6,17 @@ github介紹:
 
 一.建立倉儲(Repositories):內容出入儲放的地方 
 
-1.點"+"號選New repository New repository:新倉儲 import repository:舊倉儲 New organization:其他 
+1.點"+"號選New repository 
 
-2.寫入Repository name:s+學號.github.io 3.點選Initialize(加 public)-Create repository
+New repository:新倉儲 
+
+import repository:舊倉儲 
+
+New organization:其他 
+
+2.寫入Repository name:s+學號.github.io 
+
+3.點選Initialize(加 public)-Create repository
 
 若要刪除倉儲(repository):
  
