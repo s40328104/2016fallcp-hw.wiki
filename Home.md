@@ -1,6 +1,8 @@
 Welcome to the 2016fallcp-hw wiki!
 
-2016/9/26上課內容:#W3
+2016/9/26上課內容:
+
+#W3
 
 github介紹: 
 
