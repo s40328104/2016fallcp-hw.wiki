@@ -35,6 +35,9 @@ New organization:其他
 三.建立作業區: 點選 New repository並建立2016fallcp_hw Wiki:(上課筆記)
 
 Fork與Pull request操作說明: 
+
 1.點選"mdecorse/2016fallcp"-按Fork並點選member 
 
-2.點選帳號區(多一個2016fallcp) 3.按Pull requedt(拉回請求)
+2.點選帳號區(多一個2016fallcp) 
+
+3.按Pull requedt(拉回請求)
