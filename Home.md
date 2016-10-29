@@ -10,7 +10,11 @@ github介紹:
 
 2.寫入Repository name:s+學號.github.io 3.點選Initialize(加 public)-Create repository
 
-若要刪除倉儲(repository): 1.點選Setting-往下滑至紅字區(Danger Zone) 2.點選 Delete this repository 3.打入s+學號.github.io即可刪除(刪除後倉儲無法回復)
+若要刪除倉儲(repository):
+ 
+1.點選Setting-往下滑至紅字區(Danger Zone) 
+
+2.點選 Delete this repository 3.打入s+學號.github.io即可刪除(刪除後倉儲無法回復)
 
 二.建立投影片: 
 
