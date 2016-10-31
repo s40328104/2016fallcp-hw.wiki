@@ -11,14 +11,14 @@
 #http://cadlab.mde.tw/post/index.html
 
 #3.Leo程式用法:
-ctrl+u=往上移
+ctrl+u往上移
 
-ctrl+d=往下移
+ctrl+d往下移
 
-ctrl+r=right line往右移
+ctrl+r往右移
 
-ctrl+l=left line往左移
+ctrl+l往左移
 
-ctrl+b=python呈現程式碼
+ctrl+b呈現程式碼
 
-ctrl+i=create新增
+ctrl+i新增
