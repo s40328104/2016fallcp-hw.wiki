@@ -1,6 +1,6 @@
 #Week 8(2016/10/31)
 
-#上課內容:
+#上課內容:個別分出各組成員
 
 data2 = open("w6_group.txt").read()
 #print(data2)
