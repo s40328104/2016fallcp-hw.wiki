@@ -1,6 +1,8 @@
 #Week3(2016/9/26)
 
-#上課內容:1.https://vimeo.com/183950627
+#上課內容:
+
+#        1.https://vimeo.com/183950627
          
 #        2.https://vimeo.com/183954581
 
