@@ -19,6 +19,6 @@ ctrl+r=right line往右移
 
 ctrl+l=left line往左移
 
-ctrl+b=python 呈現程式碼
+ctrl+b=python呈現程式碼
 
-ctrl+i=create 新增
+ctrl+i=create新增
