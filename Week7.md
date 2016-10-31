@@ -1,6 +1,6 @@
 #Week 7(2016/10/24)
 
-#上課內容:
+#上課內容:SciTE與Leo的運用
 
 data3 = open("w6_group.txt").read()
 
