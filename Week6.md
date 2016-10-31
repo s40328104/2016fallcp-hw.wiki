@@ -2,6 +2,10 @@
 
 #上課內容:
 
-#1.開啟投影片:https://mdecourse.github.io/2016fallcpa/#/
+#1.開啟投影片:
 
-#2.CAD Lab檔:http://cadlab.mde.tw/post/index.html
+#https://mdecourse.github.io/2016fallcpa/#/
+
+#2.CAD Lab檔:
+
+#http://cadlab.mde.tw/post/index.html
