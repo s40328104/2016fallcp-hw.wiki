@@ -10,7 +10,10 @@
 
 想像能力 - 因想而成像, 思令其成真之能力.
 
-# 
+#下載ShareX軟體:https://getsharex.com/#
+
+#傳至虎尾科大機械工程系Vimeo檔:https://vimeo.com/user24079973
+
 
 
 
