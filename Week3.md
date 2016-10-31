@@ -1,6 +1,12 @@
-#Week3(2016/9/23)
+#Week3(2016/9/26)
 
-#上課內容:
+#上課內容:1.https://vimeo.com/183950627
+         
+#        2.https://vimeo.com/183954581
+
+#        3.https://vimeo.com/183968919
+
+#        4.https://vimeo.com/183972313
 
 #github介紹: 
 
