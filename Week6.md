@@ -22,3 +22,31 @@ ctrl+l往左移
 ctrl+b呈現程式碼
 
 ctrl+i新增
+
+#4.投影片:
+ f 鍵全螢幕 
+
+ s 鍵顯示投影片
+
+ o 鍵全域檢視 
+
+ b 鍵切換螢幕
+
+Esc 退出全螢幕
+
+#5.cmd用法:
+
+git add 加入
+
+git clone 複製(copy)
+
+git branch 分支
+
+git checkout 把資料遷移
+
+pip install markdown
+
+pip install pelican
+
+
+
